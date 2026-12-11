@@ -14,7 +14,7 @@
 
 ## Ideias que viram soluções. Conhecimento que vira caminho.
 
-Sou Robson William, desenvolvedor frontend, designer, professor e mentor. Na **RW Studio**, conecto educação, estratégia e tecnologia para transformar desafios em experiências digitais e conhecimento em prática.
+Sou Robson William, desenvolvedor fullstack, designer, professor e mentor. Na **RW Studio**, conecto educação, estratégia e tecnologia para transformar desafios em experiências digitais e conhecimento em prática.
 
 > A tecnologia é uma ferramenta. O conhecimento é o que nos permite criar com propósito.
 
@@ -37,11 +37,11 @@ Sou Robson William, desenvolvedor frontend, designer, professor e mentor. Na **R
 ## Explore meu repertório.
 
 <details open>
-<summary><b>01 / Desenvolvimento frontend</b></summary>
+<summary><b>01 / Desenvolvimento fullstack Multiplataforma</b></summary>
 
-`HTML5` · `CSS3` · `JavaScript` · `React` · `Vue.js`
+`HTML5` · `CSS3` · `JavaScript` · `React` · `React Native.js` · `Electron.js` ·`Node.js` · `SQL`
 
-Interfaces semânticas, responsivas e acessíveis.
+Construo ciclos de projetos completos desde a interface até o Banco de dados.
 </details>
 <details>
 <summary><b>02 / Design e experiência</b></summary>
@@ -53,7 +53,7 @@ Da estratégia visual à experiência de interação.
 <details>
 <summary><b>03 / Ferramentas e processos</b></summary>
 
-`Git` · `Webpack` · `VS Code` · `Postman` · `Agile` · `Scrum`
+`Git` · `Webpack` · `VS Code` · `Postman` · `Agile` · `Scrum` · `Docker` · `IA Claude & more`
 
 Organização, colaboração e evolução contínua.
 </details>
